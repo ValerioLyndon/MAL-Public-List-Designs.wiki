@@ -68,6 +68,11 @@ To change your list to dark mode, append the entire code block from the link bel
 
 **[CODE](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarity%20Theme/Mod%20-%20Dark%20Mode%20Compressed.css)**
 
+## Further Modification
+
+- [[Add your own coloured tags.|Add-your-own-coloured-tags.]]
+- [[Install Section Category Headers|Install-Section-Category-Headers]]
+
 ## Tips & Tricks
 
 ### How to find your MyAnimeList avatar URL.
