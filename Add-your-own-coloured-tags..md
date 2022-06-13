@@ -6,7 +6,7 @@
 
 **This** is a template for adding coloured tags to your list.
 ```
-.data.tags span a[href*="=TAGNAME"] { background: COLOUR }
+.data.tags span a[href$="=TAGNAME"] { background: COLOUR }
 ```
 
 You can also change studios and licensors in a similar manner. Here are templates for that. Studios:
@@ -61,7 +61,7 @@ If you are unacquainted with how to use CSS colours, I would recommend [Googling
 
 You can also add a text color by adding in a little bit more code. Here are the templates.
 ```
-.data.tags span a[href*="=TAGNAME"] { background: BGCOLOUR; color: TEXTCOLOUR !important }
+.data.tags span a[href$="=TAGNAME"] { background: BGCOLOUR; color: TEXTCOLOUR !important }
 ```
 ```
 .data.studio span a[href$="/STUDIONUM"] { background: BGCOLOUR; color: TEXTCOLOUR !important }
@@ -104,10 +104,14 @@ See the names above each code piece? They're the comments, and are defined by pr
 
 If you have several tags you are colouring the same (maybe you have a bunch of genre tags or something), you can do this a lot easier by using commas. Instead of writing near-identical new lines for each and every tag, you can simply write the colour once. Just put commas in between the tag selectors. Here's an example of how the code would look.
 ```
-.data.tags span a[href*="=TAGNAME"],
-.data.tags span a[href*="=TAGNAME"],
-.data.tags span a[href*="=TAGNAME"]
+.data.tags span a[href$="=TAGNAME"],
+.data.tags span a[href$="=TAGNAME"],
+.data.tags span a[href$="=TAGNAME"]
 { background: COLOUR }
 ```
 
 If you use this method, make sure to not have a comma after the last selector. Notice how there are only commas between tag selectors, not after the last one. Same as in normal English, you don't end a list with another comma. Item 1, item 2, item 3. Apples, oranges, pears, and bananas. No end commas.
+
+### Colours in the preview window.
+
+Please note that due to the selectors these templates use, they will not show up in the list preview. They will **only** show up on the live versions of lists when you view them outside of the MAL editor. While I understand this can be frustrating, it is a calculated trade-off. If you use selectors that display in the preview window it means either more complicated code or opening yourself up to issues with accidentally colouring tags you didn't intentionally select. I hope you can understand.
