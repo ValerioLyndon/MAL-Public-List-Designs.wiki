@@ -41,7 +41,7 @@ body { --avatar: url(URLHERE); }
 ```
 Next, find your MyAnimeList avatar URL **OR** use a custom image URL. Then, paste the URL between the brackets of the `url()` text, overwriting where it says `URLHERE`.
 
-> See [how to find your myanimelist avatar](#how-to-find-your-myanimelist-avatar-url) to easily use your MAL image, or [image hosting tips](#image-hosting-tips) for help hosting a custom image.
+> See [how to find your myanimelist avatar](#how-to-find-your-myanimelist-avatar-url) to easily use your MAL image, or [[image hosting tips|Image-Hosting-Tips]] for help hosting a custom image.
 
 ### Step 4. (optional)
 
@@ -82,7 +82,3 @@ To change your list to dark mode, append the entire code block from the link bel
 ```
 https://cdn.myanimelist.net/images/userimages/5889451.jpg
 ```
-
-### Image hosting tips.
-
-Make sure to copy the direct link to the image. It will generally end in a file extension: png, jpg, gif, etc. For instance: `https://i.imgur.com/abc1234.png`. I recommend rehosting files from random websites to a host you trust, since links from unknown sources can often change, break, or simply not work at all.
