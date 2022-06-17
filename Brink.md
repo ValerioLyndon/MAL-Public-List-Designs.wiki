@@ -14,7 +14,7 @@ After a complete lack of creativity for the entirety of 2018, I'm quite happy to
 
 ## Installation
 
-### Step 1. *[Show this step as an image](https://files.catbox.moe/ufg28b.gif)*
+### Step 1.
 
 Copy the theme code from either of these links:
 
@@ -22,11 +22,15 @@ Copy the theme code from either of these links:
 
 > **Tip:** Use CTRL+A to select all of the CSS at once.
 
-### Step 2. *[Show this step as an image](https://files.catbox.moe/edjnn0.gif)*
+*[Show this step as an image](https://files.catbox.moe/ufg28b.gif)*
+
+### Step 2.
 
 Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and add the code you copied from that link to your "Add Custom CSS" box.
 
-### Step 3. (optional) *[Show this step as an image](https://files.catbox.moe/7itwx7.gif)*
+*[Show this step as an image](https://files.catbox.moe/edjnn0.gif)*
+
+### Step 3. (optional)
 
 If you want higher resolution images, add one or both of these lines, depending on which you need. Copy/paste the line(s) to the [u]top[/u] of your CSS.
 
@@ -42,6 +46,8 @@ Then, replace the "USERNAME" text in the lines with your [i]exact[/i] MAL userna
 ```
 @\import "https://malscraper.azurewebsites.net/covers/anime/Valerio_Lyndon/presets/dataimagelink";
 ```
+
+*[Show this step as an image](https://files.catbox.moe/7itwx7.gif)*
 
 ## Customisation
 
