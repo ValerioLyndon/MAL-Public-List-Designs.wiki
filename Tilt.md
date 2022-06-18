@@ -1,6 +1,14 @@
-# Tilt
+## Contents / Jump To
 
-## Introduction
+1. [Introduction](#introduction)
+2. [Installation](#installation)
+3. [Customisation](#customisation)
+
+***
+
+[![Preview](https://i.imgur.com/QqcmRR0.png)](https://imgur.com/a/4TiaF)
+
+# Introduction
 
 This theme was made for the 2017 list design competition here in Shishio's club, so it was interesting being on a time crunch for once. I was quite into watching airing anime, especially My Hero Academia, so you may be able to see where some of the design decisions come from. :) I went all out on the top bar, packing just about everything up there; It was an interesting challenge from a technical point of view! Not everything turned out exactly how I wanted, but I had a lot of fun creating this. I hope someone has fun using it!
 
@@ -11,7 +19,7 @@ This theme was made for the 2017 list design competition here in Shishio's club,
 
 ![Awards](https://i.imgur.com/Ba1hB2d.png)
 
-## Installation
+# Installation
 
 ### Step 1.
 
@@ -27,6 +35,6 @@ Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and find 
 
 > **Tip:** Use CTRL+A to select all of the CSS at once.
 
-## Customisation
+# Customisation
 
 If you want to change the themes' colours or images, check out the top of the code! There, you'll find an area you can insert your own image URLs and change the colours to any valid CSS colour. If you need help picking colours, just google "CSS color picker" and you'll find plenty of useful results.
