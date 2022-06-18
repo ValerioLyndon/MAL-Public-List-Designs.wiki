@@ -8,6 +8,9 @@ Welcome to the MAL-Public-List-Designs wiki!
 
 [[Clarity]]
 
+[[Brink]]
+
+[[Tilt]]
 
 
 ***
@@ -15,3 +18,5 @@ Welcome to the MAL-Public-List-Designs wiki!
 ## Knowledge Base:
 
 [[Image Hosting Tips|Image-Hosting-Tips]]
+
+[[CSS Colour Help|CSS-Colour-Help]]
