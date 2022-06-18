@@ -8,6 +8,8 @@ This mod widens the tag box and condenses it all into one cohesive paragraph, di
 
 - You will be limited to 255 characters, same as regular tags. This does not magically lengthen MAL's imposed limit.
 
+![Preview](https://i.imgur.com/LnRJfxn.png)
+
 ## Installation
 
 Place the code from this link at the bottom of your CSS.
