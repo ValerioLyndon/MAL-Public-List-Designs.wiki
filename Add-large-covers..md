@@ -4,6 +4,8 @@
 
 This mod adds larger anime/manga cover previews to your list. Does not normally work on privated lists. For help and solutions with covers and private lists, see the [FAQ & Help](#faq-&-help) section.
 
+![Preview](https://i.imgur.com/FOiVvyq.gif)
+
 ## Installation
 
 This version appears when hovering over any part of a list row.
