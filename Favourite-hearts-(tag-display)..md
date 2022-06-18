@@ -9,6 +9,8 @@ This modification changes the appearance of any tag called "Favourite" or "Favor
 - This mod cannot detect your MAL favourites. It only changes the appearance of correctly labelled tags, nothing more. Due to this, howver, you can have more than 20 entries tagged as favourites. Part of why I made this was to circumvent the item limit on non-supporter profiles.
 - If using the left-side Favourite Tag with the unedited Image Hover mod then the hover image will cover up the tag on mouse-over. You can avoid this by using the right-side version or the Hover on Circle version of the Image Hover mod.
 
+![Preview (light mode)](https://i.imgur.com/yNQMXPm.png) ![Preview(dark mode)](https://i.imgur.com/SgXVOo2.png)
+
 ## Installation
 
 Choose either option (not both). The only difference is which side the tag is positioned at. Place the code from either link to the bottom of your CSS.
