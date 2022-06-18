@@ -70,6 +70,8 @@ To change your list to dark mode, append the entire code block from the link bel
 
 ## Further Modification
 
+> **Unless otherwise instructed, add all extra code to the end of your CSS, below everything else.**
+
 - [[Change theme images & colours.||Change-theme-images-&-colours.]]
 - [[Add large covers.||Add-large-covers.]]
 - [[Favourite hearts (tag display).||Favourite-hearts-(tag-display).]]
