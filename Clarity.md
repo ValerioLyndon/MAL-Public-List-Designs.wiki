@@ -1,6 +1,13 @@
-# Clarity
+## Contents / Jump To
 
-## Introduction
+1. [Introduction](#introduction)
+2. [Installation](#installation)
+3. [Further Modification](#further-modification)
+4. [Tips & Tricks](#tips--tricks)
+
+***
+
+# Introduction
 
 The default list design didn't resonate with my aesthetics and I wished for a bit more flair than that small image banner provided. So, I started messing around and after a couple of months this is what became of the idea, albeit less refined than now. I've since improved the code to accomodate as much customization as possible. Without a doubt, this is the theme I have put the most work into. I hope you have fun with it!
 
@@ -13,7 +20,7 @@ The default list design didn't resonate with my aesthetics and I wished for a bi
 
 ![Awards](https://i.imgur.com/M5Xu7OV.png) ![Awards](https://i.imgur.com/FAkrx0C.png)
 
-## Installation
+# Installation
 
 ### Step 1.
 
@@ -68,7 +75,7 @@ To change your list to dark mode, append the entire code block from the link bel
 
 **[CODE](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarity%20Theme/Mod%20-%20Dark%20Mode%20Compressed.css)**
 
-## Further Modification
+# Further Modification
 
 > **Unless otherwise instructed, add all extra code to the end of your CSS, below everything else.**
 
@@ -83,9 +90,9 @@ To change your list to dark mode, append the entire code block from the link bel
 - [[Install Section Category Headers|Install-Section-Category-Headers]]
 - [[Popular/requested user changes.|Popular-requrested-user-changes.]]
 
-## Tips & Tricks
+# Tips & Tricks
 
-### How to find your MyAnimeList avatar URL.
+## How to find your MyAnimeList avatar URL.
 
 1. Go to your profile.
 
