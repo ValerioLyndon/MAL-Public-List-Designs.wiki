@@ -23,6 +23,8 @@ If you're already acquainted with CSS you should be good to go. But, if you're n
 ## How-To
 
 These templates can be copy-pasted for every tag that you want to colour, with `TAGNAME` replaced by a tag's URL name/format. You set the colour by replacing `COLOUR` with a CSS colour. Directly below is an example that makes tags named "Romantic Comedy" the colour orange.
+
+> [[Need help with CSS colours?|CSS-Colour-Help]]
 ```
 .data.tags span a[href$="=Romantic%20Comedy"] { background: #f2b40c }
 ```
@@ -47,15 +49,6 @@ As mentioned earlier, when putting the tag in your code it has to be the **URL v
 For studios and licensors it's almost the same, except you will need to replace the `STUDIONUM` or `LICENSORNUM` with an ID instead of a name. To find this ID number, hover over the link to the studio/licensor or visit the URL.
 
 ![](https://i.imgur.com/hHsFBA4.png)
-
-### CSS Colours
-
-If you are unacquainted with how to use CSS colours, I would recommend [Googling "color picker"](https://www.google.com/search?q=color%20picker). There is one built into Google and many other websites with the same functionality. It should work just fine as long as you have a valid CSS colour. Below is a list of all valid types, using a colour picker that provides any of these or experimenting with these values yourself should be fine.
-
-1. RGB values, i.e rgb(25, 51, 68) or rgba(25, 51, 68, 0.3)
-2. Hex values, i.e. #3689ff or #38f
-3. HSL values, i.e. hsl(281, 75%, 90%) or hsla(281, 75%, 90%, 0.7)
-4. Named colours i.e. "blue" or "red", full list [[here]](https://www.w3schools.com/colors/colors_names.asp)
 
 ## Alternate Templates - Adding a Text Colour
 
