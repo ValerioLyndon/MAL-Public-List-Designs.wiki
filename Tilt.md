@@ -4,18 +4,19 @@
 
 This theme was made for the 2017 list design competition here in Shishio's club, so it was interesting being on a time crunch for once. I was quite into watching airing anime, especially My Hero Academia, so you may be able to see where some of the design decisions come from. :) I went all out on the top bar, packing just about everything up there; It was an interesting challenge from a technical point of view! Not everything turned out exactly how I wanted, but I had a lot of fun creating this. I hope someone has fun using it!
 
-![Awards](https://i.imgur.com/Ba1hB2d.png)
-
 ### Theme Specifications & Highlights:
 - Works on modern anime and mangalists.
 - Different character images for each status page (completed, watching, etc).
 - Compact design, primarily concerned with airing season and studios.
+
+![Awards](https://i.imgur.com/Ba1hB2d.png)
 
 ## Installation
 
 ### Step 1.
 
 Change your [list preferences](https://myanimelist.net/editprofile.php?go=listpreferences) to match these settings:
+
 ![Required list preferences](https://i.imgur.com/BYRaTuK.png)
 
 ### Step 2.
