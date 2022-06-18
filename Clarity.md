@@ -70,9 +70,15 @@ To change your list to dark mode, append the entire code block from the link bel
 
 ## Further Modification
 
+- [[Change theme images & colours.||Change-theme-images-&-colours.]]
+- [[Add large covers.||Add-large-covers.]]
+- [[Favourite hearts (tag display).||Favourite-hearts-(tag-display).]]
+- [[Horizontal tags.||Horizontal-tags.]]
+- [[Character renders.||Character-renders.]]
 - [[Add your own coloured tags.|Add-your-own-coloured-tags.]]
 - [[Add tag descriptions on hover.|Add-tag-descriptions-on-hover.]]
 - [[Install Section Category Headers|Install-Section-Category-Headers]]
+- [[Popular/requrested user changes.||Popular-requested user changes.]]
 
 ## Tips & Tricks
 
