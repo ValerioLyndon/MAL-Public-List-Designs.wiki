@@ -72,16 +72,16 @@ To change your list to dark mode, append the entire code block from the link bel
 
 > **Unless otherwise instructed, add all extra code to the end of your CSS, below everything else.**
 
-- Change theme images & colours.||Change-theme-images-&-colours.
-- Add large covers.||Add-large-covers.
-- Favourite hearts (tag display).||Favourite-hearts-(tag-display).
-- Horizontal tags.||Horizontal-tags.
-- Convert tags to review/notes.||Convert-tags-to-review-notes.
-- Character renders.||Character-renders.
+- [[Change theme images and colours.|Change-theme-images-and-colours.]]
+- [[Add large covers.|Add-large-covers.]]
+- [[Favourite hearts (tag display).|Favourite-hearts-(tag-display).]]
+- [[Horizontal tags.|Horizontal-tags.]]
+- [[Convert tags to review/notes.|Convert-tags-to-review-notes.]]
+- [[Add character renders.|Add-character-renders.]]
 - [[Add your own coloured tags.|Add-your-own-coloured-tags.]]
 - [[Add tag descriptions on hover.|Add-tag-descriptions-on-hover.]]
 - [[Install Section Category Headers|Install-Section-Category-Headers]]
-- Popular/requrested user changes.||Popular-requested user changes.
+- [[Popular/requested user changes.|Popular-requrested-user-changes.]]
 
 ## Tips & Tricks
 
