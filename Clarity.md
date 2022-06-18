@@ -9,7 +9,7 @@ The default list design didn't resonate with my aesthetics and I wished for a bi
 - Supports all list columns.
 - Light and dark themes.
 - Customisable cover image, character image, profile picture, and name text.
-- Modifications for anyone's needs: horizontal tags, section headers, colours, tag descriptions, and more. See "Further Modification" section.
+- Modifications for anyone's needs: horizontal tags, section headers, colours, tag descriptions, and more. See ["Further Modification"](#further-modification) section.
 
 ![Awards](https://i.imgur.com/M5Xu7OV.png) ![Awards](https://i.imgur.com/FAkrx0C.png)
 
