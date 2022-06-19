@@ -1,6 +1,15 @@
-# Brink
+## Contents / Jump To
 
-## Introduction
+1. [Introduction](#introduction)
+2. [Installation](#installation)
+3. [Customisation](#customisation)
+4. [Further Modification](#further-modification)
+
+***
+
+![Preview](https://i.imgur.com/4JEyWMt.png)
+
+# Introduction
 
 After a complete lack of creativity for the entirety of 2018, I'm quite happy to finally share my first original cover-style theme! I made this for myself over several dozen hours, but there's lots of built-in customization options so others can enjoy it too. I highly encourage you to check the options! I hope you have fun with the theme. :)
 
@@ -12,7 +21,7 @@ After a complete lack of creativity for the entirety of 2018, I'm quite happy to
 - Tag-focused design. Tags take up the right column on each list item, all individually separated.
 - Streamlined "more info" UI, stripped down to comments only (just look for "Notes" on any entry).
 
-## Installation
+# Installation
 
 ### Step 1.
 
@@ -49,10 +58,79 @@ Then, replace the "USERNAME" text in the lines with your [i]exact[/i] MAL userna
 
 *[Show this step as an image](https://files.catbox.moe/7itwx7.gif)*
 
-## Customisation
+# Customisation
 
 Any [list columns](https://myanimelist.net/editprofile.php?go=listpreferences) will work, however `Image`s are required and you must choose between `Chapters` or `Volumes` — not both. The minimum items I recommend are: Image, Score, Episodes/Chapters or Volumes, and Tags. *Do not enable too many list columns at once or they will overlap other elements.*
 
 To add a banner or background, enable the respective section ("Cover Image" or "Background Image") and upload your image of choice. I recommend a ratio of 10:3 (i.e. 1920x576) for the banner image, but any size will work. You can change the background position using MAL's built-in tools (default is center-center), but attachment and repeat functions will not have any effect. More in-depth modification will require changing the CSS.
 
 For more in-depth control such as **theme colours**, image **brightness**, and various **setting toggles**, see the "Variables" section near the top of the code.
+
+# Further Modification
+
+> **Unless otherwise instructed, add these to the end of the code, beneath the "mods" header.**
+
+## Light theme
+
+![Preview](https://i.imgur.com/beqMt6h.png)
+
+[[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/modThemeLight.min.css) - Compressed
+
+[[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/modThemeLight.css) - Uncompressed
+
+I highly recommend brightening your cover images in the theme settings.
+
+## Category-coloured info backgrounds
+
+![Preview](https://i.imgur.com/QhB2gFT.png)
+
+[[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/modCatColInfoBG.css)
+
+## Pre-category banner & background images
+
+[[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/modPerCategoryImages.css)
+
+After installing the code, you'll need to modify it to add images. First, you'll need to upload your image to a third-party image host such as Imgur. Then, replace the "URLHERE" from within any of the parentheses to the direct link to your image.
+
+For instance, to add a banner to the "Completed" section, we would find the section:
+
+![Section to find](https://i.imgur.com/LTz1UeE.png)
+
+And then input the image URL we want, like so:
+
+![Modified section](https://i.imgur.com/6xqbBor.png)
+
+To keep any of the images blank, simply leave the parentheses contents as "URLHERE" or blank.
+
+> [[Image Hosting Tips|Image-Hosting-Tips]]
+
+## Hide hentai covers
+
+![Preview](https://i.imgur.com/e8KC1ox.png)
+
+[[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/modHideHentaiCovers.min.css) - Compressed
+
+[[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/modHideHentaiCovers.css) - Uncompressed
+
+**It should be noted:**
+1. This mod is not automatic, and uses the tag system. To blur a cover, add the "Hentai" tag to that entry. Make sure you have tags enabled in your list settings!
+2. This mod disables the scroll on the tag section, meaning too many tags will overflow outside of the ideal area, and perhaps even outside of the item itself.
+3. This mod will not be visible in the preview window. Check your list as you would normally to see the change.
+
+## Edit overlay redesign
+
+![Preview](https://i.imgur.com/4FUgvvu.png)
+
+Adds styling to the overlay popup that shows when you edit a list entry. This addition will not be visible to other users. You will need the Stylus browser extension to install this. Please install here: [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) or [Firefox](https://addons.mozilla.org/firefox/addon/styl-us/).
+
+[[Install]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Brink%20Theme/modEditOverlay.user.css)
+
+When you visit that page, you should be prompted by Stylus to install the userstyle. I recommend disabling update checks.
+
+![Disable update checks](https://i.imgur.com/qVmkCaN.png)
+
+Once installed, there are various options you can change. Go to the "manage" page of Stylus, find the installed file, and click on the gear icon.
+
+![Options how-to](https://i.imgur.com/O4a7uZu.png)
+
+![Options how-to](https://i.imgur.com/FADXQPZ.png)
