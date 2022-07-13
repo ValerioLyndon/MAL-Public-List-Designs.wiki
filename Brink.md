@@ -27,7 +27,7 @@ After a complete lack of creativity for the entirety of 2018, I'm quite happy to
 
 Copy the theme code from either of these links:
 
-**[Compressed Code - Recommended!](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarity%20Theme/Theme%20-%20Compressed.css)** | **[Uncompressed Code - Use if you want to tinker with the code](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarity%20Theme/Theme%20-%20Compressed.css)**
+**[Compressed Code - Recommended!](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/Brink.min.css)** | **[Uncompressed Code - Use if you want to tinker with the code](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/Brink.css)**
 
 > **Tip:** Use CTRL+A to select all of the CSS at once.
 
