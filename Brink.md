@@ -86,7 +86,7 @@ I highly recommend brightening your cover images in the theme settings.
 
 [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/modCatColInfoBG.css)
 
-## Pre-category banner & background images
+## Per-category banner & background images
 
 [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/modPerCategoryImages.css)
 
