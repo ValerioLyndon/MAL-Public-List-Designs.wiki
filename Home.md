@@ -6,6 +6,8 @@ Welcome to the MAL-Public-List-Designs wiki!
 
 ## Install a theme:
 
+[[Clarified]]
+
 [[Clarity]]
 
 [[Brink]]
