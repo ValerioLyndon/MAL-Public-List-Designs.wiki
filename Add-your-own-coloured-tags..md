@@ -1,4 +1,4 @@
-*You are here:* [[Home]] > [[Clarity]] > **Add your own coloured tags.**
+*You are here:* [[Home]] > [[Clarity]] / [[Clarified]] > **Add your own coloured tags.**
 
 ***
 
