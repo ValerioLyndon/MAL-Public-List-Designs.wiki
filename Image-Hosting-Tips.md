@@ -2,23 +2,26 @@
 
 ***
 
+## Contents / Jump To
+
+- [The Basics](#the-basics)
+- [Recommended image hosts](#recommended-image-hosts)
+- [Direct links](#direct-links)
+- - [Getting the direct link from PostImage](#getting-the-direct-link-from-postimage)
+- - [Getting the direct link from Imgur](#getting-the-direct-link-from-imgur)
+- - [Generic help with direct links](#generic-help-with-direct-links)
+
+***
+
+# The Basics
+
 Before anything else, I **highly** recommend re-hosting random images you find onto a trusted image hosting service. Using links from random websites *can* work, but the image may break, change, or have bugs when other people view it. I've seen it many times. Instead, you should save the image to your PC and upload it to a host that you trust to not change.
 
 Speaking of, your PC is not a file host! You must upload files from your PC to a valid image host. If your URL begins with `file:///` then the image will not work.
 
 > See the [recommended image hosts](#recommended-image-hosts) if you don't know any.
 
-### Help with direct links
-
-When using an image in CSS, it must be the **direct** link to an image. It cannot be a link to a webpage. This means that when you visit the URL it should **only** display the image. No navigation bar, no ads, nothing. Just the image.
-
-You can often tell just by looking at an image if it is a direct link. While not an absolute rule, it will generally end in a file extension: png, jpg, gif, etc. For instance: https://i.imgur.com/abc1234.png. If you can't find the direct link, most images allow you to right click the image and select "Copy Image Link", "Copy Image Address", or even "Open Image in New Tab" then copy the URL from the address bar.
-
-> These right-click options may be worded slightly different depending on your OS and browser.
-
-![Chrome right-click menu](https://i.imgur.com/gD7P8XY.png) ![Firefox right-click menu](https://i.imgur.com/pGaxnXQ.png)
-
-### Recommended image hosts
+# Recommended image hosts
 
 Hosts are listed in order of precedence.
 
@@ -28,3 +31,44 @@ Hosts are listed in order of precedence.
 2. [Imgur](https://imgur.com/)
 - **Pros:** Proven image host with a long history.
 - **Cons:** Hard to find the direct link. Does not support webp or svg.
+
+# Direct links
+
+When using an image in CSS, it must be the **direct** link to an image. It cannot be a link to a webpage. This means that when you visit the URL it should **only** display the image. No navigation bar, no ads, nothing. Just the image.
+
+You can often tell just by looking at an image if it is a direct link. While not an absolute rule, it will generally end in a file extension: png, jpg, gif, etc. For instance: https://i.postimg.cc/abcd1234/example.png or https://i.imgur.com/abc1234.png.
+
+## Getting the direct link from PostImage
+
+On PostImage, you can find the direct link quite easily after uploading. It will be in the "Direct link" text field, as seen here:
+
+![screenshot of PostImage direct link text field](https://i.imgur.com/Ibjhdjk.png)
+
+## Getting the direct link from Imgur
+
+On Imgur, it is a bit more complex. Once you've uploaded an image, find the dropdown menu inside the three dots button. Once viewing that menu, click "Get share links".
+
+![screenshot of Imgur dropdown menu](https://i.imgur.com/7CVLVKg.png)
+
+Then, copy the "BBCode (Forums)" option.
+
+![screenshot of Imgur share links](https://i.imgur.com/48Dcqb3.png)
+
+The copied text should look something like this:
+```
+[img]https://i.imgur.com/axwPirp.png[/img]
+```
+
+Just remove the `[img]` and `[/img]` text from the start and end. The output should look like this:
+```
+https://i.imgur.com/axwPirp.png
+```
+And you've got the direct link to your image!
+
+## Generic help with direct links
+
+If you can't find the direct link, most images allow you to right click the image and select "Copy Image Link", "Copy Image Address", or even "Open Image in New Tab" then copy the URL from the address bar.
+
+> These right-click options may be worded slightly different depending on your OS and browser.
+
+![Chrome right-click menu](https://i.imgur.com/gD7P8XY.png) ![Firefox right-click menu](https://i.imgur.com/pGaxnXQ.png)
