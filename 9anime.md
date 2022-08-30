@@ -35,7 +35,7 @@ Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and disab
 
 On the same page as step 2, find the "Add Custom CSS" box. Choose one of these links and add the entire CSS from it into your Custom CSS box.
 
-[Compressed Code - Recommended!](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/9anime%20Theme/Theme%20-%20Compressed%20FI.css) | [Uncompressed Code - Use if you want to tinker with the code](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/9anime%20Theme/Theme.css)
+[Compressed Code - Recommended!](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/9anime%20Theme/Theme%20-%20Compressed.css) | [Uncompressed Code - Use if you want to tinker with the code](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/9anime%20Theme/Theme.css)
 
 > Tip: Use CTRL+A to select all of the CSS at once.
 
