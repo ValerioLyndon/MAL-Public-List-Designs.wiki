@@ -24,7 +24,7 @@ The default list design didn't resonate with my aesthetics and I wished for a bi
 
 ### Step 1.
 
-First up, [list columns](https://myanimelist.net/editprofile.php?go=listpreferences). All items work, but there are some situations that can look strange. Here's what to be careful of.
+First up, [list columns](https://myanimelist.net/editprofile.php?go=listpreferences). Most items work, but "Notes" are disabled by default and there are some situations that can look strange. Here's what to be careful of.
 
 **Groupings (items that should be enabled together):**
 * "Chapters" + "Volumes"
