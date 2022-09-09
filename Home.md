@@ -10,6 +10,8 @@ Welcome to the MAL-Public-List-Designs wiki!
 
 [[Clarity]]
 
+[[Agile]]
+
 [[Brink]]
 
 [[Tilt]]
