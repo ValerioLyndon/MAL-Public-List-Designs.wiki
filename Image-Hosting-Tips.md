@@ -21,7 +21,7 @@ Speaking of, your PC is not a file host! You must upload files from your PC to a
 
 # Recommended image hosts
 
-Hosts are listed in order of precedence.
+If you don't have a preferred image host already, try one of these. Hosts are listed in order of precedence.
 
 1. [PostImage](https://postimages.org/)
 - **Pros:** Has a long history. Easy to find the direct link. Supports webp.
