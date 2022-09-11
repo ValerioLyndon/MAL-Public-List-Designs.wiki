@@ -19,8 +19,6 @@ Before anything else, I **highly** recommend re-hosting random images you find o
 
 Speaking of, your PC is not a file host! You must upload files from your PC to a valid image host. If your URL begins with `file:///` then the image will not work.
 
-> See the [recommended image hosts](#recommended-image-hosts) if you don't know any.
-
 # Recommended image hosts
 
 Hosts are listed in order of precedence.
