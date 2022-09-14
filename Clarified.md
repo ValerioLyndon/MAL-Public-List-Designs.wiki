@@ -75,7 +75,7 @@ Adds a character to the banner for some extra life.
 
 ### Installation:
 
-1. Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified Theme/Modifications/Banner%20Character.css)
+1. Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Banner%20Character.css)
 2. Find the `url(https://i.imgur.com/JmxfBcB.png)` text within the newly pasted code. Change the URL inside of the parentheses to your desired image. Be sure to not delete the `url()` text.
 
 > [[Image Hosting Tips]]
