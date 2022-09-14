@@ -41,4 +41,57 @@ Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and add t
 
 > **Unless otherwise instructed, add all extra code to the end of your CSS, below everything else.**
 
-Will add this later!
+- [Add Avatar](#add-avatar)
+- [Add Character to Banner](#add-character-to-banner)
+- [Add Character Renders](#add-character-renders)
+- Highlight Favourites (todo)
+- Review-style Tags (todo)
+- Category-coloured Header Buttons (todo)
+- Category-coloured List Accents (todo)
+- Change Header Height (todo)
+- Change List Width (todo)
+- [DIY Coloured Tags](https://github.com/ValerioLyndon/MAL-Public-List-Designs/wiki/Add-your-own-coloured-tags.)
+
+***
+
+## Add Avatar
+
+![](https://i.imgur.com/b5WAFey.png)
+
+Adds a banner to the category bar, similar to Clarity.
+
+### Installation:
+
+1. Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Add%20Avatar.css)
+2. Find the `url(https://i.imgur.com/0IaceDs.gif)` text within the newly pasted code. Change the URL inside of the parentheses to your desired image. Be sure to not delete the `url()` text.
+
+> [[Image Hosting Tips]]
+
+## Add Character to Banner
+
+![](https://i.imgur.com/ErgFVsZ.png)
+
+Adds a character to the banner for some extra life.
+
+### Installation:
+
+1. Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified Theme/Modifications/Banner%20Character.css)
+2. Find the `url(https://i.imgur.com/JmxfBcB.png)` text within the newly pasted code. Change the URL inside of the parentheses to your desired image. Be sure to not delete the `url()` text.
+
+> [[Image Hosting Tips]]
+
+## Add Character Renders
+
+![](https://i.imgur.com/AmZkI3s.png)
+
+Add a character on one or both sides of your list.
+
+### Installation:
+
+1. Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Renders.css)
+2. Find the two `url(URLHERE)` texts within the newly pasted code. One will be below a "Left Render" label, the other below a "Right Render". Change one or both of the URL inside of the parentheses to your desired image(s). Be sure to not delete the `url()` text.
+
+> [[Image Hosting Tips]]
+
+If you wish to tweak the sizing or positioning of the renders, change the `background-position` and `background-size` values nearby each URL text. The position is a simple X and Y alignment or position, and the size is either a "px" pixel size or "%" percent size. More info on both of these CSS properties can be found online: [background-position](https://www.w3schools.com/cssref/pr_background-position.asp) / [background-size](https://www.w3schools.com/cssref/css3_pr_background-size.asp).
+
