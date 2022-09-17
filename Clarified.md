@@ -44,12 +44,12 @@ Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and add t
 - [Add Avatar](#add-avatar)
 - [Add Character to Banner](#add-character-to-banner)
 - [Add Character Renders](#add-character-renders)
-- Highlight Favourites (todo)
-- Review-style Tags (todo)
-- Category-coloured Header Buttons (todo)
-- Category-coloured List Accents (todo)
-- Change Header Height (todo)
-- Change List Width (todo)
+- [Highlight Favourites](#highlight-favourites)
+- [Review-style Tags](#review-style-tags)
+- [Category-coloured Header Buttons](#category-coloured-header-buttons)
+- [Category-coloured List Accents](#category-coloured-list-accents)
+- [Change Header Height](#change-header-height)
+- [Change List Width](#change-list-width)
 - [DIY Coloured Tags](https://github.com/ValerioLyndon/MAL-Public-List-Designs/wiki/Add-your-own-coloured-tags.)
 
 ***
@@ -95,3 +95,88 @@ Add a character on one or both sides of your list.
 
 If you wish to tweak the sizing or positioning of the renders, change the `background-position` and `background-size` values nearby each URL text. The position is a simple X and Y alignment or position, and the size is either a "px" pixel size or "%" percent size. More info on both of these CSS properties can be found online: [background-position](https://www.w3schools.com/cssref/pr_background-position.asp) / [background-size](https://www.w3schools.com/cssref/css3_pr_background-size.asp).
 
+## Highlight Favourites
+
+![](https://i.imgur.com/2nSTNx4.png)
+
+Highlight your favourite items with a coloured border and heart. This mod requires the use of Tags.
+
+### Installation:
+
+Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Highlight%20Favourites.css)
+
+By default, this will highlight any item that has a "Favourite" tag. If you wish to change this to a different tag, find and replace the `Favourite` text within the code. There are two instances you will have to change. Example before: `[href$="=Favourite"]`, example after: `[href$="=MyNewTag"]`. Be sure that the tag is in URL format.
+
+> [Need help with URL formatting?](https://github.com/ValerioLyndon/MAL-Public-List-Designs/wiki/Add-your-own-coloured-tags.#getting-the-tag-in-url-format)
+
+To change the icon, font the `content: "♥";` text. You can change the heart icon to any other character or emoji you want, but be sure to not remove the surrounding double-quotes.
+
+## Review-style Tags
+
+![](https://i.imgur.com/h7cpCn8.png)
+
+Converts the tag area into a singular box, better-suited for mini reviews. Remember that the tag area is still limited to 255 characters at most.
+
+### Installation:
+
+Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Review%20Tags.css)
+
+## Category-coloured Header Buttons
+
+![](https://i.imgur.com/Xn60v6U.png)
+
+Add some more colour to your list!
+
+### Installation:
+
+Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Category%20Header%20Colours.css)
+
+It will inherit the category colours from the rest of the list. If you wish to change these colours, you can change the category variables by adding this other code. Change the `hsl()` colour values to any valid CSS colour.
+```
+/**
+ * Colour Tweaks
+ */
+
+body {
+	--all-items: hsl(311, 40%, 51%) ;
+	--current: hsl(125, 70%, 29.7%) ;
+	--completed: hsl(223, 40%, 51.2%) ;
+	--onhold: hsl(46, 60%, 32.45%) ;
+	--dropped: hsl(359, 55%, 51.25%) ;
+	--planned: hsl(0, 0%, 43.72%) ;
+}
+
+/* END of Colour Tweaks */
+```
+
+> [Need help getting a CSS colour?](https://mdn.github.io/css-examples/tools/color-picker/)
+
+## Category-coloured List Accents
+
+![](https://i.imgur.com/UXrmNjI.png)
+
+Changes link colours and other accents on list items to take after their respective categories.
+
+### Installation:
+
+Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Category%20Accents.css)
+
+## Change Header Height
+
+Increase or decrease the header/banner height as desired.
+
+### Installation:
+
+1. Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Header%20Size.css)
+2. Find the `height: 400px;` within the mod.
+3. Change the `400` number to any number you want. Do not remove the `px` at the end or the value will not be valid.
+
+## Change List Width
+
+Increase or decrease the list width. Be aware that low values should not be used with many list columns enabled or there may be overflow issues.
+
+### Installation:
+
+1. Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/List%20Width.css)
+2. Find the `--list-width: 1060px;` text near the top of the mod.
+3. Change the `1060` number to any number you want. Do not remove the `px` at the end or the value will not be valid.
