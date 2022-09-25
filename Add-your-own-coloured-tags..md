@@ -17,6 +17,10 @@ Licensors:
 ```
 .data.licensor span a[href$="/LICENSORNUM"] { background: COLOUR }
 ```
+Genres:
+```
+.data.genre span a[href$="genre=GENRENUM"] { background: COLOUR }
+```
 
 If you're already acquainted with CSS you should be good to go. But, if you're not and are absolutely lost, read on for in-depth explanations. Most of the information relating to tags also applies to studios and licensors. I will specify exceptions where needed.
 
@@ -29,13 +33,16 @@ These templates can be copy-pasted for every tag that you want to colour, with `
 .data.tags span a[href$="=Romantic%20Comedy"] { background: #f2b40c }
 ```
 
-And here are examples of studios and licensors being modified, where we replaced the `STUDIONUM` and `LICENSORNUM` texts in the same manner.
+And here are examples of studios, licensors, and genres being modified, where we replaced the `STUDIONUM`/`LICENSORNUM`/`GENRENUM` texts in the same manner.
 ```
 /* Kyoto Animation */
 .data.studio span a[href$="/2"] { background: #196619 }
 
 /* Fanworks */
 .data.studio span a[href$="/866"] { background: black }
+
+/* Action */
+.data.genre span a[href$="genre=1"] { background: rgba(255, 50, 100) }
 ```
 
 ### Getting the tag in URL format.
@@ -46,7 +53,7 @@ As mentioned earlier, when putting the tag in your code it has to be the **URL v
 
 > Alternatively, you can run the text through a [URL encoder](https://meyerweb.com/eric/tools/dencoder/). Just use your favourite search engine to find one.
 
-For studios and licensors it's almost the same, except you will need to replace the `STUDIONUM` or `LICENSORNUM` with an ID instead of a name. To find this ID number, hover over the link to the studio/licensor or visit the URL.
+For studios, licensors, and genres it's almost the same, except you will need to replace the `STUDIONUM`/`LICENSORNUM`/`GENRENUM` with an ID instead of a name. To find this ID number, hover over the link to the studio/licensor/genre or visit the URL.
 
 ![](https://i.imgur.com/hHsFBA4.png)
 
@@ -62,6 +69,9 @@ You can also add a text color by adding in a little bit more code. Here are the 
 ```
 .data.licensor span a[href$="/LICENSORNUM"] { background: BGCOLOUR; color: TEXTCOLOUR !important }
 ```
+```
+.data.genre span a[href$="genre=GENRENUM"] { background: BGCOLOUR; color: TEXTCOLOUR !important }
+```
 
 The only difference between this and the earlier templates are the addition of `; color: __ !important`. You could also not change the background at all, only changing the text colour, by simply removing the `background: __;` text. For example:
 ```
@@ -72,6 +82,9 @@ The only difference between this and the earlier templates are the addition of `
 ```
 ```
 .data.licensor span a[href$="/LICENSORNUM"] { color: TEXTCOLOUR !important }
+```
+```
+.data.genre span a[href$="genre=GENRENUM"] { color: TEXTCOLOUR !important }
 ```
 
 With that you should be able to colour your tags. I hope that helped! Read on for extra tips if you desire.
