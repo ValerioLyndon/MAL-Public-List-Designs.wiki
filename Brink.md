@@ -114,7 +114,9 @@ After adding this code, you can change the height of the banner by following the
 
 ![Preview](https://i.imgur.com/iMqYXgI.png)
 
-[[Code]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Brink%20Theme/modFavouriteTags.css)
+Before installing the main code, please install this Tag Overflow code: [[Code]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Brink%20Theme/modAllowTagOverflow.css). This will allow the mod to function correctly.
+
+[[Main Code]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Brink%20Theme/modFavouriteTags.css)
 
 Add a heart icon to your favourite items by using tags!
 
@@ -122,9 +124,11 @@ Add a heart icon to your favourite items by using tags!
 
 ![Preview](https://i.imgur.com/e8KC1ox.png)
 
-[[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/modHideHentaiCovers.min.css) - Compressed
+Before installing the main code, please install this Tag Overflow code: [[Code]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Brink%20Theme/modAllowTagOverflow.css). This will allow the mod to function correctly.
 
-[[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/modHideHentaiCovers.css) - Uncompressed
+[[Main Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/modHideHentaiCovers.min.css) - Compressed
+
+[[Main Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Brink%20Theme/modHideHentaiCovers.css) - Uncompressed
 
 **It should be noted:**
 1. This mod is not automatic, and uses the tag system. To blur a cover, add the "Hentai" tag to that entry. Make sure you have tags enabled in your list settings!
