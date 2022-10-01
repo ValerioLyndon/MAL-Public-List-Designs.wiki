@@ -104,6 +104,20 @@ To keep any of the images blank, simply leave the parentheses contents as "URLHE
 
 > [[Image Hosting Tips|Image-Hosting-Tips]]
 
+## Change Banner Height
+
+[[Code]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Brink%20Theme/modBannerHeight.css)
+
+After adding this code, you can change the height of the banner by following the instructions at the top of the mod and modifying the `0.3` after `--banner-height`.
+
+## Favourite Tags
+
+![Preview](https://i.imgur.com/iMqYXgI.png)
+
+[[Code]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Brink%20Theme/modFavouriteTags.css)
+
+Add a heart icon to your favourite items by using tags!
+
 ## Hide hentai covers
 
 ![Preview](https://i.imgur.com/e8KC1ox.png)
@@ -116,6 +130,16 @@ To keep any of the images blank, simply leave the parentheses contents as "URLHE
 1. This mod is not automatic, and uses the tag system. To blur a cover, add the "Hentai" tag to that entry. Make sure you have tags enabled in your list settings!
 2. This mod disables the scroll on the tag section, meaning too many tags will overflow outside of the ideal area, and perhaps even outside of the item itself.
 3. This mod will not be visible in the preview window. Check your list as you would normally to see the change.
+
+## Tag Scores
+
+![Preview](https://i.imgur.com/597ByAc.png)
+
+[[Code]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Brink%20Theme/modTagScoresDedicated.css)
+
+This is a **compelete override** of the score and tag columns and will completely replace the score on your list with a tag. Your tag score must be the first tag, and any other tags on your list will be invisible.
+
+This **cannot** be used with other tag mods such as Favourite Tags or Hide Hentai Covers. This may change in the future, but for now they will break when used together.
 
 ## Edit overlay redesign
 
