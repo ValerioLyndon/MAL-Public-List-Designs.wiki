@@ -149,15 +149,21 @@ This **cannot** be used with other tag mods such as Favourite Tags or Hide Henta
 
 ![Preview](https://i.imgur.com/4FUgvvu.png)
 
-Adds styling to the overlay popup that shows when you edit a list entry. This addition will not be visible to other users. You will need the Stylus browser extension to install this. Please install here: [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) or [Firefox](https://addons.mozilla.org/firefox/addon/styl-us/).
+Adds styling to the overlay popup that shows when you edit a list entry. This addition will not be visible to other users. 
 
-[[Install]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Brink%20Theme/modEditOverlay.user.css)
+### To Install
 
-When you visit that page, you should be prompted by Stylus to install the userstyle. I recommend disabling update checks.
+1. You will need the Stylus browser extension to install this. Please install here: [Chrome/Chromium Browsers](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) or [Firefox](https://addons.mozilla.org/firefox/addon/styl-us/).
+
+2. Click this link: [[Mod Install]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Brink%20Theme/modEditOverlay.user.css)
+
+3. When you visit the mod install link, you should be prompted by Stylus to install the userstyle.
+
+4. I recommend disabling update checks. After that, just click "Install style" and everything should work!
 
 ![Disable update checks](https://i.imgur.com/qVmkCaN.png)
 
-Once installed, there are various options you can change. Go to the "manage" page of Stylus, find the installed file, and click on the gear icon.
+5. Once installed, there are various options you can change. Go to the "manage" page of Stylus, find the installed file, and click on the gear icon.
 
 ![Options how-to](https://i.imgur.com/O4a7uZu.png)
 
