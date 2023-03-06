@@ -19,7 +19,7 @@ After a complete lack of creativity for the entirety of 2018, I'm quite happy to
 - Several easily changeable user options at the top of the CSS.
 - Items rated 8, 9, or 10 are highlighted so people can see what you like at a glance.
 - Tag-focused design. Tags take up the right column on each list item, all individually separated.
-- Streamlined "more info" UI, stripped down to comments only (just look for "Notes" on any entry).
+- Full support for the new "Notes" column!
 
 # Installation
 
@@ -60,7 +60,7 @@ Then, replace the "USERNAME" text in the lines with your [i]exact[/i] MAL userna
 
 # Customisation
 
-Any [list columns](https://myanimelist.net/editprofile.php?go=listpreferences) will work, however `Image`s are required and you must choose between `Chapters` or `Volumes` — not both. The minimum items I recommend are: Image, Score, Episodes/Chapters or Volumes, and Tags. *Do not enable too many list columns at once or they will overlap other elements.*
+Any [list columns](https://myanimelist.net/editprofile.php?go=listpreferences) will work, however `Image`s are required and you must choose between `Chapters` or `Volumes` — not both. The minimum items I recommend are: Image, Score, Episodes/Chapters or Volumes, and Tags.
 
 To add a banner or background, enable the respective section ("Cover Image" or "Background Image") and upload your image of choice. I recommend a ratio of 10:3 (i.e. 1920x576) for the banner image, but any size will work. You can change the background position using MAL's built-in tools (default is center-center), but attachment and repeat functions will not have any effect. More in-depth modification will require changing the CSS.
 
