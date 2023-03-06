@@ -7,7 +7,7 @@
 
 ***
 
-![Preview](https://i.imgur.com/4JEyWMt.png)
+[![Preview](https://i.imgur.com/4JEyWMt.png)](https://imgur.com/a/QX3w99R)
 
 # Introduction
 
