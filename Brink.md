@@ -41,7 +41,7 @@ Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and add t
 
 ### Step 3. (optional)
 
-If you want higher resolution images, add one or both of these lines, depending on which you need. Copy/paste the line(s) to the [u]top[/u] of your CSS.
+If you want higher resolution images, add one or both of these lines, depending on which you need. Copy/paste the line(s) to the _**top**_ of your CSS.
 
 For your animelist:
 ```
