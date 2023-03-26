@@ -86,7 +86,7 @@ Adds a character to the banner for some extra life.
 
 Add a character on one or both sides of your list.
 
-### Installation:
+### Installation (two renders):
 
 1. Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Renders.css)
 2. Find the two `url(URLHERE)` texts within the newly pasted code. One will be below a "Left Render" label, the other below a "Right Render". Change one or both of the URL inside of the parentheses to your desired image(s). Be sure to not delete the `url()` text.
@@ -94,6 +94,22 @@ Add a character on one or both sides of your list.
 > [[Image Hosting Tips]]
 
 If you wish to tweak the sizing or positioning of the renders, change the `background-position` and `background-size` values nearby each URL text. The position is a simple X and Y alignment or position, and the size is either a "px" pixel size or "%" percent size. More info on both of these CSS properties can be found online: [background-position](https://www.w3schools.com/cssref/pr_background-position.asp) / [background-size](https://www.w3schools.com/cssref/css3_pr_background-size.asp).
+
+### Installation (two renders per category):
+
+1. Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Renders%20(Per-Category).css)
+2. Find the two `url()` or `none` texts for each category within the newly pasted code. Each category and render is clearly labelled with the render codes right after:
+```
+/* completed */
+--mod-render-left: none right bottom / contain;
+--mod-render-right: none left bottom / contain;
+```
+3. Change the `left` and/or `right` variables as desired. These variables represent a normal [CSS background property](https://developer.mozilla.org/en-US/docs/Web/CSS/background#values).
+- The "none" text can be changed to a [CSS url](https://developer.mozilla.org/en-US/docs/Web/CSS/url): `url(https://example.com/image.png)`
+- The `left bottom`/`right bottom` are the [position](https://www.w3schools.com/cssref/pr_background-position.asp) of the image relative to the render container.
+- the `contain` is the [size](https://www.w3schools.com/cssref/css3_pr_background-size.asp).
+
+> [[Image Hosting Tips]]
 
 ## Highlight Favourites
 
