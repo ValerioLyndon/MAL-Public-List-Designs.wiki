@@ -73,10 +73,25 @@ Adds a banner to the category bar, similar to Clarity.
 
 Adds a character to the banner for some extra life.
 
-### Installation:
+### Installation (one character):
 
 1. Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Banner%20Character.css)
 2. Find the `url(https://i.imgur.com/JmxfBcB.png)` text within the newly pasted code. Change the URL inside of the parentheses to your desired image. Be sure to not delete the `url()` text.
+
+> [[Image Hosting Tips]]
+
+### Installation (one character per category):
+
+1. Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Banner%20Character%20(Per-Category).css)
+2. Find the variables for each category within the newly pasted code. Each category and render is clearly labelled with the character code right after the category:
+```
+/* everything */
+--mod-character: url(https://i.imgur.com/Z4bKk1O.png) calc(50% - 510px) 10% / auto 140% no-repeat;
+```
+3. Change the variable as desired. This variable represents a normal [CSS background property](https://developer.mozilla.org/en-US/docs/Web/CSS/background#values).
+- The `url()` text can be set to any valid image URL you've hosted or `none` if you don't want any.
+- The text after the URL and before the slash (`calc(50% - 510px) 10%`) are the X & Y [positions](https://www.w3schools.com/cssref/pr_background-position.asp) of the image.
+- the text after the slash (`auto 140%`) and before `no-repeat` is the [size](https://www.w3schools.com/cssref/css3_pr_background-size.asp).
 
 > [[Image Hosting Tips]]
 
