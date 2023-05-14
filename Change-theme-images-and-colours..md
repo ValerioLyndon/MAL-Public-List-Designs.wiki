@@ -2,6 +2,17 @@
 
 ***
 
+## Contents / Jump To
+
+- [Changing images](#changing-images)
+- - [Cover banner](#cover-banner)
+- - [Character image](#character-image)
+- - [Background image](#background-image)
+- - [Extra additions](#extra-additions)
+- [Changing colours](#changing-colours)
+
+***
+
 ## Changing images
 
 Here is a list of code templates. Add these to the bottom of your CSS, then replace the `URLHERE` texts with a direct link to your image.
