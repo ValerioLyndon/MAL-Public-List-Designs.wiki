@@ -32,7 +32,7 @@ If you don't have a preferred image host already, try one of these. Hosts are li
 - **Notes:** Only upload images with an account! As of May 2023, Imgur may delete any images not tied to an account, so be sure you're logged in!
 3. [ImageChest](https://imgchest.com/)
 - **Pros:** Supports webp. Easy to find the direct link.
-- **Cons:** Unproven history, having only existed a couple of years.
+- **Cons:** Unproven history, having only existed a couple of years. Does not support svg.
 
 # Direct links
 
