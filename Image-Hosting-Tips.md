@@ -9,6 +9,8 @@
 - [Direct links](#direct-links)
 - - [Getting the direct link from PostImage](#getting-the-direct-link-from-postimage)
 - - [Getting the direct link from Imgur](#getting-the-direct-link-from-imgur)
+- - [Getting the direct link from ImageChest](#getting-the-direct-link-from-imagechest)
+- - [Getting the direct link from Dropbox](#getting-the-direct-link-from-dropbox)
 - - [Generic help with direct links](#generic-help-with-direct-links)
 
 ***
@@ -36,7 +38,6 @@ If you don't have a preferred image host already, try one of these. Hosts are li
 4. [Dropbox](https://www.dropbox.com)
 - **Pros:** Supports any file.
 - **Cons:** Being a file host, you must have an account with a storage limit and sharing is more convoluted. 
-- **Notes:** For help sharing files from Dropbox, see the "Upload to Dropbox" section of [Shishio's tutorial](https://myanimelist.net/forum/?topicid=1911384).
 
 # Direct links
 
@@ -70,6 +71,20 @@ Just remove the `[img]` and `[/img]` text from the start and end. The output sho
 https://i.imgur.com/axwPirp.png
 ```
 And you've got the direct link to your image!
+
+## Getting the direct link from ImageChest
+
+ImageChest has a similar UI to Imgur, but it's much easier to get the URL. Once you've uploaded your image, open the dropdown at the top right of your image. Click "Get Links".
+
+![screenshot of ImageChest "Get Links" dropdown](https://i.imgur.com/hOBfEw3.png)
+
+Then find the "URL" field and click "Copy". Easy as that!
+
+![screenshot of ImageChest's URL field](https://i.imgur.com/BrOFi7G.png)
+
+## Getting the direct link from Dropbox
+
+For help sharing files from Dropbox, see the "Upload to Dropbox" section of [Shishio's tutorial](https://myanimelist.net/forum/?topicid=1911384).
 
 ## Generic help with direct links
 
