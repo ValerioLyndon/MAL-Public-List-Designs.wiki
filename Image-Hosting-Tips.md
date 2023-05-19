@@ -33,6 +33,10 @@ If you don't have a preferred image host already, try one of these. Hosts are li
 3. [ImageChest](https://imgchest.com/)
 - **Pros:** Supports webp. Easy to find the direct link.
 - **Cons:** Unproven history, having only existed a couple of years. Does not support svg.
+4. [Dropbox](https://www.dropbox.com)
+- **Pros:** Supports any file.
+- **Cons:** Being a file host, you must have an account with a storage limit and sharing is more convoluted. 
+- **Notes:** For help sharing files from Dropbox, see the "Upload to Dropbox" section of [Shishio's tutorial](https://myanimelist.net/forum/?topicid=1911384).
 
 # Direct links
 
