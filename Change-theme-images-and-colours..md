@@ -31,17 +31,17 @@ Alternatively, you can use this code to add a banner for each category:
 \*------------------------------*/
 
 /* All Anime */
-[data-query*='status":7'] { --banner: url(URLHERE); }
+[data-query*='"status":7'] { --banner: url(URLHERE); }
 /* Watching/Reading */
-[data-query*='status":1'] { --banner: url(URLHERE); }
+[data-query*='"status":1'] { --banner: url(URLHERE); }
 /* Completed */
-[data-query*='status":2'] { --banner: url(URLHERE); }
+[data-query*='"status":2'] { --banner: url(URLHERE); }
 /* Onhold */
-[data-query*='status":3'] { --banner: url(URLHERE); }
+[data-query*='"status":3'] { --banner: url(URLHERE); }
 /* Dropped */
-[data-query*='status":4'] { --banner: url(URLHERE); }
+[data-query*='"status":4'] { --banner: url(URLHERE); }
 /* Planned */
-[data-query*='status":6'] { --banner: url(URLHERE); }
+[data-query*='"status":6'] { --banner: url(URLHERE); }
 
 /*------------------------E-N-D-*/
 ```
@@ -61,17 +61,17 @@ Alternatively, you can use this code to add a charcter for each category:
 \*------------------------------*/
 
 /* All Anime */
-[data-query*='status":7'] { --character: url(URLHERE); }
+[data-query*='"status":7'] { --character: url(URLHERE); }
 /* Watching/Reading */
-[data-query*='status":1'] { --character: url(URLHERE); }
+[data-query*='"status":1'] { --character: url(URLHERE); }
 /* Completed */
-[data-query*='status":2'] { --character: url(URLHERE); }
+[data-query*='"status":2'] { --character: url(URLHERE); }
 /* Onhold */
-[data-query*='status":3'] { --character: url(URLHERE); }
+[data-query*='"status":3'] { --character: url(URLHERE); }
 /* Dropped */
-[data-query*='status":4'] { --character: url(URLHERE); }
+[data-query*='"status":4'] { --character: url(URLHERE); }
 /* Planned */
-[data-query*='status":6'] { --character: url(URLHERE); }
+[data-query*='"status":6'] { --character: url(URLHERE); }
 
 /*------------------------E-N-D-*/
 ```
@@ -87,17 +87,17 @@ Alternatively, you can use this code to add a background for each category:
 \*------------------------------*/
 
 /* All Anime */
-body[data-query*='status":7'] { --background: url(URLHERE); }
+body[data-query*='"status":7'] { --background: url(URLHERE); }
 /* Watching/Reading */
-body[data-query*='status":1'] { --background: url(URLHERE); }
+body[data-query*='"status":1'] { --background: url(URLHERE); }
 /* Completed */
-body[data-query*='status":2'] { --background: url(URLHERE); }
+body[data-query*='"status":2'] { --background: url(URLHERE); }
 /* Onhold */
-body[data-query*='status":3'] { --background: url(URLHERE); }
+body[data-query*='"status":3'] { --background: url(URLHERE); }
 /* Dropped */
-body[data-query*='status":4'] { --background: url(URLHERE); }
+body[data-query*='"status":4'] { --background: url(URLHERE); }
 /* Planned */
-body[data-query*='status":6'] { --background: url(URLHERE); }
+body[data-query*='"status":6'] { --background: url(URLHERE); }
 
 /*------------------------E-N-D-*/
 ```
