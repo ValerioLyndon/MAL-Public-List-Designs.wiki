@@ -1,21 +1,36 @@
-[size=125]This guide is meant to assist you in getting high resolution cover images fixed and working on your anime or manga list in cases of breakage and low-resolution, blurry images. So if your images look like this...
+# WIP - DON'T USE THIS GUIDE
 
-[img]https://i.imgur.com/QVxtM7C.png[/img]
+*You are here:* [[Home]] > Fixing Cover Images
+
+***
+
+## Contents / Jump To
+
+
+
+***
+
+This guide will assist you in fixing low-resolution or blurry images and making them high resolution. So, if they look like this...
+
+![](https://i.imgur.com/QVxtM7C.png)
 
 ... but are meant to look like this...
 
-[img]https://i.imgur.com/tlY1EYL.png[/img]
+![](https://i.imgur.com/tlY1EYL.png)
 
-... you're in the right place. Let's go over some of the causes and how to correct them.[/size]
+... you're in the right place. Let's get started!
 
-[size=150][b]Causes of Issues & How to Fix Them[/b][/size]
-[size=110][list][*] If only one or two covers are affected, you may simply have to wait 24 hours for the generator to catch up.
-[*] You may have a private list. Set it to public in your [url=https://myanimelist.net/editprofile.php?go=listpreferences]list settings[/url], or see the "Fix for Any Issue" below.
-[*] The Brave browser's adblocker can cause issues. Try enabling third-party cookies for MAL or lowering your "shield" entirely. You may also try the "Fix for Certain Extensions or Browsers" below.
-[*] The Safari browser may disable the automatic detection of your username/list type. Try the "Fix for Certain Extensions or Browsers".
-[*] Many themes using the Modern preset require you to have images enabled in your [url=https://myanimelist.net/editprofile.php?go=listpreferences]settings[/url]. Try enabling them.
-[*] If the problem began after you modified the theme, you may have accidentally broken the code. Try a fresh install of the theme from wherever you acquired it.
-[*] If you're using a privacy or adblocking extension, these may be causing issue. Try temporarily disabling extensions to see if it helps. If this fixes your issue, there is usually a way to re-enable the extension while disabling its functionality on MyAnimeList.[/list][/size]
+## Simple Troubleshooting
+
+Sometimes the cause and fix can be simple, so you should check these common causes of issues and see if that fixes your problem!
+
+- If only one or two covers are affected, try waiting 24 hours for the generator to catch up.
+- If you are using a theme on a Modern preset, enable Images in your [settings](https://myanimelist.net/editprofile.php?go=listpreferences). Even if this doesn't work, keep them enabled for the rest of the guide.
+- If your list is private, either set it to public in your [list settings](https://myanimelist.net/editprofile.php?go=listpreferences), or move to  [fixing the issue](#fixing-the-issue).
+- If the problem began after you modified the theme, you may have accidentally broken the code. Try a fresh install of the theme from wherever you acquired it.
+
+## Fixing the Issue
+
 [size=150][b]Fix for Certain Extensions or Browsers[/b][/size]
 
 [size=110][list=1][*] Split your anime/mangalist over two [url=https://myanimelist.net/ownlist/style]themes/styles[/url]; You can use identical code except for the separate anime/mangalist links provided here. This is to prevent loading CSS data we won't need, thereby speeding up load times. You may skip this step [b]unless[/b] you are using the "more" generator preset.
