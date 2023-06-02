@@ -24,6 +24,8 @@ Welcome to the MAL-Public-List-Designs wiki!
 
 ## Knowledge Base:
 
+[[CSS Colour Help|CSS-Colour-Help]]
+
 [[Image Hosting Tips|Image-Hosting-Tips]]
 
-[[CSS Colour Help|CSS-Colour-Help]]
+[Improving Image Quality](https://myanimelist.net/blog.php?eid=833466)
