@@ -6,7 +6,7 @@
 
 ***
 
-![Preview](https://files.catbox.moe/daqh7g.webp)
+![Preview](https://files.catbox.moe/k6r4c4.webp)
 
 # Introduction
 
