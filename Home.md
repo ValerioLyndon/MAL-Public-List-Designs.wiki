@@ -1,4 +1,4 @@
-Welcome to the MAL-Public-List-Designs wiki!
+Welcome to V.L's list design wiki! While focused around my own themes, there are some articles in the [Knowledge Base](#knowledge-base) section that are universally useful. Perhaps you were linked to one of them!
 
 ***
 
