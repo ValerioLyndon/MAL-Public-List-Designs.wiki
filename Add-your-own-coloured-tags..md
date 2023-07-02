@@ -22,7 +22,7 @@ Genres:
 .data.genre span a[href$="genre=GENRENUM"] { background: COLOUR }
 ```
 
-If you're already acquainted with CSS you should be good to go. But, if you're not and are absolutely lost, read on for in-depth explanations. Most of the information relating to tags also applies to studios and licensors. I will specify exceptions where needed.
+If you're already acquainted with CSS you should be good to go. But, if you're not and are absolutely lost, read on for in-depth explanations. Most of the information relating to tags also applies to studios, licensors, and genres. I will specify exceptions where needed.
 
 ## How-To
 
