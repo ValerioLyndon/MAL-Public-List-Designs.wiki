@@ -7,9 +7,9 @@
 - [The Basics](#the-basics)
 - [Recommended image hosts](#recommended-image-hosts)
 - [Direct links](#direct-links)
-- - [Getting the direct link from PostImage](#getting-the-direct-link-from-postimage)
 - - [Getting the direct link from Imgur](#getting-the-direct-link-from-imgur)
 - - [Getting the direct link from ImageChest](#getting-the-direct-link-from-imagechest)
+- - [Getting the direct link from PostImage](#getting-the-direct-link-from-postimage)
 - - [Getting the direct link from Dropbox](#getting-the-direct-link-from-dropbox)
 - - [Generic help with direct links](#generic-help-with-direct-links)
 
@@ -25,16 +25,16 @@ Speaking of, your PC is not a file host! You must upload files from your PC to a
 
 If you don't have a preferred image host already, try one of these.
 
-1. [PostImage](https://postimages.org/)
-- **Pros:** Has a long history. Easy to find the direct link. Supports webp.
-- **Cons:** Does not support svg. Large image files can get downsized when served.
-2. [Imgur](https://imgur.com/)
+1. [Imgur](https://imgur.com/)
 - **Pros:** Proven image host with a long history.
 - **Cons:** Does not allow NSFW. Hard to find the direct link. Does not support webp or svg.
 - **Notes:** Only upload images with an account! As of May 2023, Imgur may delete any images not tied to an account, so be sure you're logged in!
-3. [ImageChest](https://imgchest.com/)
+2. [ImageChest](https://imgchest.com/)
 - **Pros:** Supports webp. Easy to find the direct link.
 - **Cons:** Unproven history, having only existed a couple of years. Does not support svg.
+3. [PostImage](https://postimages.org/)
+- **Pros:** Has a long history. Easy to find the direct link. Supports webp.
+- **Cons:** Downsizes large images when linked directly, causing quality loss. Does not support svg. Large image files can get downsized when served.
 4. [Dropbox](https://www.dropbox.com)
 - **Pros:** Supports any file.
 - **Cons:** Being a file host, you must have an account with a storage limit and sharing is more convoluted. 
