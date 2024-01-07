@@ -88,7 +88,7 @@ To change your list to dark mode, append the entire code block from the link bel
 - [[Add your own coloured tags.|Add-your-own-coloured-tags.]]
 - [[Add tag descriptions on hover.|Add-tag-descriptions-on-hover.]]
 - [[Install Section Category Headers|Install-Section-Category-Headers]]
-- [[Popular/requested user changes.|Popular-requrested-user-changes.]]
+- [[Popular/requested user changes.|Popular-requested-user-changes.]]
 
 # Tips & Tricks
 
