@@ -46,6 +46,7 @@ Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and add t
 - [Add Character Renders](#add-character-renders)
 - [Highlight Favourites](#highlight-favourites)
 - [Review-style Tags](#review-style-tags)
+- [Expandable Cover Images](#expandable-cover-images)
 - [Category-coloured Header Buttons](#category-coloured-header-buttons)
 - [Category-coloured List Accents](#category-coloured-list-accents)
 - [Change Header Height](#change-header-height)
@@ -151,6 +152,16 @@ Converts the tag area into a singular box, better-suited for mini reviews. Remem
 ### Installation:
 
 Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Review%20Tags.css)
+
+## Expandable Cover Images
+
+![](https://i.imgur.com/Et0FtZW.png)
+
+Expands cover images upon mouse hover. This gives you an easier way to view them!
+
+### Installation:
+
+Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Enlarged%20Hover%20Images.css)
 
 ## Category-coloured Header Buttons
 
