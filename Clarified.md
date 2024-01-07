@@ -49,6 +49,7 @@ Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and add t
 - [Expandable Cover Images](#expandable-cover-images)
 - [Category-coloured Header Buttons](#category-coloured-header-buttons)
 - [Category-coloured List Accents](#category-coloured-list-accents)
+- [Switch Tag & Genre Locations](#switch-tag--genre-locations)
 - [Change Header Height](#change-header-height)
 - [Change List Width](#change-list-width)
 - [DIY Coloured Tags](https://github.com/ValerioLyndon/MAL-Public-List-Designs/wiki/Add-your-own-coloured-tags.)
@@ -202,6 +203,14 @@ Changes link colours and other accents on list items to take after their respect
 ### Installation:
 
 Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Category%20Accents.css)
+
+## Switch Tag & Genre Locations
+
+Swaps the tags & genres from their left & right positions to right & left. :)
+
+### Installation:
+
+Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Switch%20Tags%20&%20Genres.css)
 
 ## Change Header Height
 
