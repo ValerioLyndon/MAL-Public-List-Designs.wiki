@@ -1,4 +1,4 @@
-*You are here:* [[Home]] > [[Clarity]] > **Popular/requrested user changes.**
+*You are here:* [[Home]] > [[Clarity]] > **Popular/requested user changes.**
 
 ***
 
