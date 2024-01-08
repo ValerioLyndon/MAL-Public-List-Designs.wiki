@@ -46,7 +46,7 @@ Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and add t
 - [Add Character Renders](#add-character-renders)
 - [Highlight Favourites](#highlight-favourites)
 - [Review-style Tags](#review-style-tags)
-- [Emoji Tags](#emoji-tags)
+- [Emoji Genres](#emoji-genres)
 - [Expandable Cover Images](#expandable-cover-images)
 - [Category-coloured Header Buttons](#category-coloured-header-buttons)
 - [Category-coloured List Accents](#category-coloured-list-accents)
