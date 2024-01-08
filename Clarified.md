@@ -41,6 +41,7 @@ Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and add t
 
 > **Unless otherwise instructed, add all extra code to the end of your CSS, below everything else.**
 
+- [Change Theme](#change-theme)
 - [Add Avatar](#add-avatar)
 - [Add Character to Banner](#add-character-to-banner)
 - [Add Character Renders](#add-character-renders)
@@ -57,6 +58,46 @@ Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and add t
 - [DIY Coloured Tags](https://github.com/ValerioLyndon/MAL-Public-List-Designs/wiki/Add-your-own-coloured-tags.)
 
 ***
+
+## Change Theme
+
+You can change theme colours and images by using pre-defined codes, modifying them yourself, or a combination of both!
+
+The pre-defined themes right now are:
+- [Light (forced)](https://valeriolyndon.github.io/MAL-Public-List-Designs/Clarified%20Theme/Themes/Light.css)
+- [Dark (forced)](https://valeriolyndon.github.io/MAL-Public-List-Designs/Clarified%20Theme/Themes/Dark.css)
+- [Breezy](https://valeriolyndon.github.io/MAL-Public-List-Designs/Clarified%20Theme/Themes/Breezy.css)
+- [Tokyo Revengers](https://valeriolyndon.github.io/MAL-Public-List-Designs/Clarified%20Theme/Themes/Tokyo%20Revengers.css)
+
+Let's find out how to use them! All the colour and image controls are at the bottom of the CSS, clearly marked by the `!THEME` text:
+```
+/*=========
+  !THEME
+  =========*/
+```
+To replace the theme entirely with one of the ones already mentioned, simply delete everything between this THEME marker and the `USER` marker:
+```
+/*=========
+  !USER
+  =========*/
+```
+Don't delete the markers themselves, just what's between. You can then paste the new theme where the old one was.
+
+To change any of the images or colours yourself, find the line that sounds like what you want and change its value. The colour variables accept any [[CSS Colour|CSS-Colour-Help]], while the images support any CSS image value such as `none` or `url(https://example.com/image.png)`. Here's a list of the most common variables you may want to change:
+- `background` for the background image.
+- `auxiliary-background` for the second background image that gets layered over the first.
+- `cover` for the cover image.
+
+Here's an example of some custom values:
+```
+:root {
+	--background: url(https://files.catbox.moe/m0v1f6.webp);
+	--auxiliary-background: none;
+	--cover: url(https://i.imgur.com/RAelPvJ.jpg);
+}
+```
+
+> [[Image Hosting Tips]]
 
 ## Add Avatar
 
