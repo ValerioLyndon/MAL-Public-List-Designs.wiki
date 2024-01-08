@@ -164,7 +164,7 @@ Adds emoji to your genres for easier identification!
 
 ### Installation:
 
-Append this code: [[Code]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Clarified%20Theme/Modifications/Emoji%20Genres.css
+Append this code: [[Code]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Clarified%20Theme/Modifications/Emoji%20Genres.css)
 
 ### Customisation:
 
