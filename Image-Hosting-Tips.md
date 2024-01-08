@@ -9,6 +9,7 @@
 - [Direct links](#direct-links)
 - - [Getting the direct link from Imgur](#getting-the-direct-link-from-imgur)
 - - [Getting the direct link from ImageChest](#getting-the-direct-link-from-imagechest)
+- - [Getting the direct link from ImgBB](#getting-the-direct-link-from-imgbb)
 - - [Getting the direct link from PostImage](#getting-the-direct-link-from-postimage)
 - - [Getting the direct link from Dropbox](#getting-the-direct-link-from-dropbox)
 - - [Generic help with direct links](#generic-help-with-direct-links)
@@ -32,10 +33,13 @@ If you don't have a preferred image host already, try one of these.
 2. [ImageChest](https://imgchest.com/)
 - **Pros:** Supports webp. Easy to find the direct link.
 - **Cons:** Unproven history, having only existed a couple of years. Does not support svg.
-3. [PostImage](https://postimages.org/)
+3. [ImgBB](https://imgbb.com/)
+- **Pros:** Easy to find the direct link, supports webp and AVIF.
+- **Cons:** Website has quirks which can make it hard to use.
+4. [PostImage](https://postimages.org/)
 - **Pros:** Has a long history. Easy to find the direct link. Supports webp.
-- **Cons:** Downsizes large images when linked directly, causing quality loss. Does not support svg. Large image files can get downsized when served.
-4. [Dropbox](https://www.dropbox.com)
+- **Cons:** Large image files can get downsized when served directly, causing quality loss. Does not support svg. Large image files can get downsized when served.
+5. [Dropbox](https://www.dropbox.com)
 - **Pros:** Supports any file.
 - **Cons:** Being a file host, you must have an account with a storage limit and sharing is more convoluted. 
 
@@ -50,6 +54,12 @@ You can often tell just by looking at an image if it is a direct link. While not
 On PostImage, you can find the direct link quite easily after uploading. It will be in the "Direct link" text field, as seen here:
 
 ![screenshot of PostImage direct link text field](https://i.imgur.com/Ibjhdjk.png)
+
+## Getting the direct link from ImgBB
+
+On ImgBB, you can find the direct link quite easily after uploading. You may have to select "Direct links" from the dropdown but it remembers your choice.
+
+![screenshot of Imgbb direct link text field](https://i.imgur.com/iR9v5wU.png)
 
 ## Getting the direct link from Imgur
 
