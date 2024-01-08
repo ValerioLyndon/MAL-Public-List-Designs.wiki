@@ -50,6 +50,7 @@ Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and add t
 - [Category-coloured Header Buttons](#category-coloured-header-buttons)
 - [Category-coloured List Accents](#category-coloured-list-accents)
 - [Switch Tag & Genre Locations](#switch-tag--genre-locations)
+- [Blur Hentai](#blur-hentai)
 - [Change Header Height](#change-header-height)
 - [Change List Width](#change-list-width)
 - [DIY Coloured Tags](https://github.com/ValerioLyndon/MAL-Public-List-Designs/wiki/Add-your-own-coloured-tags.)
@@ -211,6 +212,26 @@ Swaps the tags & genres from their left & right positions to right & left. :)
 ### Installation:
 
 Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Switch%20Tags%20&%20Genres.css)
+
+## Blur Hentai
+
+![](https://i.imgur.com/p5m0AtG.png)
+
+Enables you to blurs hentai by manually adding tags.
+
+> *This mod will not display in the list preview. View your main list page to see it in action.*
+
+### Installation:
+
+Append this code: [[Code]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Clarified%20Theme/Modifications/Blur%20Hentai.css)
+
+### Customisation:
+
+To change which tag gets blurred, replace all 3 instances of `Hentai` to your desired tag name.
+
+> *You will need the URL-formatted version of the tag name. For help, see: [here](https://github.com/ValerioLyndon/MAL-Public-List-Designs/wiki/Add-your-own-coloured-tags.#getting-the-tag-in-url-format).*
+
+You can also change the text from "Sensitive Content" by changing the text between the double quotes.
 
 ## Change Header Height
 
