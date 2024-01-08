@@ -221,6 +221,8 @@ Enables you to blurs hentai by manually adding tags.
 
 > *This mod will not display in the list preview. View your main list page to see it in action.*
 
+> *If using the Review Tags mod, be sure to place all "Hentai" tags at the end of each tag section or else there will be trailing commas in some areas.*
+
 ### Installation:
 
 Append this code: [[Code]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Clarified%20Theme/Modifications/Blur%20Hentai.css)
