@@ -46,6 +46,7 @@ Go to your [style page](https://myanimelist.net/ownlist/style/theme/1) and add t
 - [Add Character Renders](#add-character-renders)
 - [Highlight Favourites](#highlight-favourites)
 - [Review-style Tags](#review-style-tags)
+- [Emoji Tags](#emoji-tags)
 - [Expandable Cover Images](#expandable-cover-images)
 - [Category-coloured Header Buttons](#category-coloured-header-buttons)
 - [Category-coloured List Accents](#category-coloured-list-accents)
@@ -154,6 +155,20 @@ Converts the tag area into a singular box, better-suited for mini reviews. Remem
 ### Installation:
 
 Append this code: [[Code]](https://raw.githubusercontent.com/ValerioLyndon/MAL-Public-List-Designs/master/Clarified%20Theme/Modifications/Review%20Tags.css)
+
+## Emoji Genres
+
+![](https://i.imgur.com/gZnXleK.png)
+
+Adds emoji to your genres for easier identification!
+
+### Installation:
+
+Append this code: [[Code]](https://valeriolyndon.github.io/MAL-Public-List-Designs/Clarified%20Theme/Modifications/Emoji%20Genres.css
+
+### Customisation:
+
+If you want to change the emojis or even write text instead, the code is labelled for each genre. Just find the `--gicon: "✌️"` and change the emoji inside of the double quotes to whatever you want. Don't remove the double quotes though!
 
 ## Expandable Cover Images
 
