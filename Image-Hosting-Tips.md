@@ -38,10 +38,10 @@ If you don't have a preferred image host already, try one of these.
 - **Cons:** Website has quirks which can make it hard to use.
 4. [PostImage](https://postimages.org/)
 - **Pros:** Has a long history. Easy to find the direct link. Supports webp.
-- **Cons:** Large image files can get downsized when served directly, causing quality loss. Does not support svg. Large image files can get downsized when served.
+- **Cons:** Large image files can get downsized when served directly, causing quality loss. Does not support svg.
 5. [Dropbox](https://www.dropbox.com)
 - **Pros:** Supports any file.
-- **Cons:** Being a file host, you must have an account with a storage limit and sharing is more convoluted. 
+- **Cons:** More difficult/convoluted upload and sharing process. Has a storage limit.
 
 # Direct links
 
