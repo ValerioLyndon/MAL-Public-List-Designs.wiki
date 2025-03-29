@@ -26,9 +26,11 @@ If you're already acquainted with CSS you should be good to go. But, if you're n
 
 ## How-To
 
-These templates can be copy-pasted for every tag that you want to colour, with `TAGNAME` replaced by a tag's URL name/format. You set the colour by replacing `COLOUR` with a CSS colour. Directly below is an example that makes tags named "Romantic Comedy" the colour orange.
+The provided templates can be copy-pasted for every tag that you want to colour. Simply paste the template then replace the `TAGNAME` with a tag's URL-formatted name and the `COLOUR` with a valid CSS colour. Be sure to copy these templates below other CSS to ensure it overwrites any other themes you have applied.
 
-> [[Need help with CSS colours?|CSS-Colour-Help]]
+For help with CSS colours, see [[my guide|CSS-Colour-Help]]. For help with URL formatted tags, see the [next section](#getting-the-tag-in-url-format).
+
+This is an example that makes tags named "Romantic Comedy" the colour orange.
 ```
 .data.tags span a[href$="=Romantic%20Comedy"] { background: #f2b40c }
 ```
