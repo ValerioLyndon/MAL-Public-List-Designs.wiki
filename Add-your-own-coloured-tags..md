@@ -49,13 +49,13 @@ And here are examples of studios, licensors, and genres being modified, where we
 
 ### Getting the tag in URL format.
 
-As mentioned earlier, when putting the tag in your code it has to be the **URL version** of your tag. The easiest way to find the URL version of your tag is by hovering your mouse over your tag while on your anime/mangalist. In one of your screen corners (generally bottom left) it should display the URL, including the tag section, and you can copy it into the code as seen there. It will be after the `tag=` text.
+As mentioned earlier, when putting the tag in your code it has to be the **URL version** of your tag. The easiest way to find the URL version of your tag is by clicking on the tag on an item that has it. You can then check your browser's URL/address bar to find the URL-encoded version of the tag and you can copy it into the code from there. It will be after the `tag=` text.
 
-![](https://i.imgur.com/XMI239y.png)
+![](https://i.imgur.com/DhkZPC8.png)
 
 > Alternatively, you can run the text through a [URL encoder](https://meyerweb.com/eric/tools/dencoder/). Just use your favourite search engine to find one.
 
-For studios, licensors, and genres it's almost the same, except you will need to replace the `STUDIONUM`/`LICENSORNUM`/`GENRENUM` with an ID instead of a name. To find this ID number, hover over the link to the studio/licensor/genre or visit the URL.
+For studios, licensors, and genres it's almost the same, except you will need to replace the `STUDIONUM`/`LICENSORNUM`/`GENRENUM` with an ID instead of a name. To find this ID number, you can use the same method to check the URL by clicking on the studio/genre/etc. Or hover your mouse over the link to the studio/licensor/genre and in most browsers it will display the URL in one of your screen corners.
 
 ![](https://i.imgur.com/hHsFBA4.png)
 
